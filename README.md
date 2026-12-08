@@ -18,9 +18,9 @@ Pousser les fichiers sur GitHub, puis dans **Settings → Pages**, sélectionner
 
 ## Contenu et vidéos
 
-`index.html` contient deux sections : le projet en développement (deux extraits), puis les trois membres (un extrait chacun). Les titres, descriptions et vidéos sont des emplacements à compléter, pas des projets réels.
+`index.html` présente Playful Data, puis les trois membres. Le projet met en vedette l’extrait 2, suivi des extraits 1, 3 et 4. Les affiches locales sont des versions WebP des miniatures YouTube. `project-videos.js` charge le lecteur au clic. Chaque affiche et chaque légende pointent vers l’extrait sur YouTube, y compris lorsque JavaScript est désactivé.
 
-Pour ajouter une vidéo, remplacer le `div.video-placeholder` concerné par une iframe avec l’identifiant de la vidéo et un titre descriptif :
+Pour modifier un extrait du projet, mettre à jour les deux liens YouTube, l’affiche et la légende dans son `<figure>`. Pour ajouter une vidéo au profil d’un membre, utiliser une iframe avec l’identifiant de la vidéo et un titre descriptif.
 
 ```html
 <iframe
@@ -33,11 +33,11 @@ Pour ajouter une vidéo, remplacer le `div.video-placeholder` concerné par une 
 ></iframe>
 ```
 
-Conserver le `figure` et modifier son `figcaption`. Aucun démarrage automatique. Ne pas utiliser une URL `watch?v=…` comme source de l’iframe.
+Utiliser une URL `/embed/…` comme source de l’iframe. La lecture des extraits de Playful Data démarre à l’activation de l’affiche.
 
 ## Style et débogage
 
-- `styles.css` : palette dans `:root`, police dans `body`, grilles vidéo et breakpoint mobile à 700px.
+- `styles.css` contient la palette, la typographie et les mises en page selon la largeur. Le trio affiche des profils empilés sur mobile, des bios à côté des médias à partir de 700 px et trois colonnes à partir de 1 100 px.
 - Style absent : vérifier la requête `styles.css` dans le panneau Network du navigateur et la casse du nom de fichier.
 - Vidéo indisponible : vérifier son identifiant, sa visibilité et l’autorisation d’intégration définie par son propriétaire.
 - Publication absente ou ancienne : vérifier Actions et la branche choisie dans Pages.
@@ -46,11 +46,11 @@ Conserver le `figure` et modifier son `figcaption`. Aucun démarrage automatique
 
 ## Police
 
-Lato est la police du site, incluse dans `assets/fonts/lato-regular.ttf` (400) et `assets/fonts/lato-bold.ttf` (700), sous licence SIL Open Font License (voir `assets/fonts/lato-OFL.txt`). Source : https://github.com/google/fonts/tree/main/ofl/lato. Elle est chargée localement via `@font-face`, sans requête à Google Fonts ni installation par les visiteurs. Arial et sans-serif servent de repli.
+Lato est la police du site, incluse dans `assets/fonts/lato-regular.woff2` (400) et `assets/fonts/lato-bold.woff2` (700), sous licence SIL Open Font License (voir `assets/fonts/lato-OFL.txt`). Source : https://github.com/google/fonts/tree/main/ofl/lato. Elle est chargée localement via `@font-face`, sans requête à Google Fonts ni installation par les visiteurs. Arial et sans-serif servent de repli.
 
 ## Photo du trio
 
-`assets/images/landslide-trio.jpg` est une copie optimisée de la photo fournie (2400 × 1600 pixels). Elle apparaît en ouverture, sur toute la largeur. Le cadre CSS au ratio 15:7 masque les 20 % supérieurs et les 10 % inférieurs de la photo 3:2 avec `object-position: center 66.6667%`; le fichier original reste intact. LANDSLIDE se superpose en bas à droite. Le site utilise uniquement cette copie du dépôt, sans dépendance au chemin du fichier original. Pour remplacer la photo, mettre à jour son chemin, ses dimensions et son texte alternatif dans `index.html`.
+Le navigateur choisit une version WebP du portrait parmi les largeurs de 480, 960, 1 440 et 2 400 pixels. `assets/images/landslide-trio.jpg` (2 400 × 1 600 pixels) sert de repli. Le cadre au ratio 15:7 a une hauteur maximale sur grand écran pour donner plus de place à la présentation. Pour remplacer le portrait, mettre à jour les variantes, le chemin de repli, les dimensions et le texte alternatif dans `index.html`.
 
 ### Erreur YouTube 153
 
@@ -60,8 +60,8 @@ Ne pas tester les vidéos en ouvrant directement `index.html` en `file://`. YouT
 
 `title-animation.js` déplace les mêmes lettres entre sept versions du titre. Playful Data reste affiché 6 secondes à la première occurrence, puis 15 secondes aux suivantes, chaque variante 3,5 secondes; Trois modes sont conservés : groupes de trois (0), lettres individuelles (1) et défilement rapide des caractères sur place (2, toutes les 50 ms). Seul le mode 2 est actif; modifier `activeModes` dans `title-animation.js` pour changer la sélection. Pour les déplacements, avec des départs décalés et de petites trajectoires courbes (700 à 850 ms, plus les délais). Modifier `phrases` et les durées dans ce fichier. Un onglet masqué suspend le minuteur; le survol ne le suspend pas. Le premier minuteur démarre à l’initialisation du script, sans attendre les polices ni les vidéos. Avec la préférence de réduction des animations, le titre reste fixe. Sans JavaScript, le titre HTML reste visible. Vérifier manuellement les mouvements, le cadrage mobile et la lecture des vidéos.
 
-Le titre animé utilise Archivo Black, hébergée dans `assets/fonts/archivo-black.ttf` avec sa licence `archivo-black-OFL.txt`. Le reste du site conserve Lato. La taille et le rose du titre se règlent dans `.featured h1`; la mesure centrée des lettres se règle dans `.title-ruler`.
+Le titre animé utilise Archivo Black, hébergée dans `assets/fonts/archivo-black.woff2` avec sa licence `archivo-black-OFL.txt`. Le reste du site conserve Lato. La taille et le rose du titre se règlent dans `.featured h1` et `--project-accent`. La mesure centrée des lettres se règle dans `.title-ruler`.
 
 Le mode de défilement alterne gauche → droite, droite → gauche, centre → bords et bords → centre. Chaque caractère défile pendant 400 ms, avec un décalage de 45 ms selon sa position dans la vague.
 
-Le nom LANDSLIDE superposé à la photo utilise Raleway, hébergée dans `assets/fonts/raleway-variable.ttf` avec la licence `raleway-OFL.txt`. Playful Data conserve Archivo Black.
+Le nom LANDSLIDE superposé à la photo utilise Raleway, hébergée dans `assets/fonts/raleway-variable.woff2` avec la licence `raleway-OFL.txt`. Playful Data conserve Archivo Black.

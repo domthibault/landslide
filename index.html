@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="LANDSLIDE — collectif artistique réunissant Vivian Li, David Piazza et Dominic Thibault. Projet en développement et extraits des projets des membres.">
+    <meta name="description" content="LANDSLIDE — collectif artistique réunissant Vivian Li, David Piazza et Dominic Thibault. Découvrez Playful Data et les projets des membres.">
     <meta name="theme-color" content="#21132f">
     <title>LANDSLIDE — Collectif artistique</title>
     <link rel="stylesheet" href="./styles.css">
@@ -12,145 +12,176 @@
     <a class="skip-link" href="#main">Aller au contenu</a>
     <figure class="trio-portrait">
       <div class="portrait-frame">
-      <a class="wordmark portrait-wordmark" href="./" aria-label="LANDSLIDE — accueil">LANDSLIDE</a>
-        <img src="./assets/images/landslide-trio.jpg" width="2400" height="1600"
-          alt="Les trois membres de LANDSLIDE devant une projection de formes géométriques colorées."
-          fetchpriority="high">
+        <picture>
+          <source type="image/webp" sizes="100vw" srcset="
+            ./assets/images/landslide-trio-480.webp 480w,
+            ./assets/images/landslide-trio-960.webp 960w,
+            ./assets/images/landslide-trio-1440.webp 1440w,
+            ./assets/images/landslide-trio-2400.webp 2400w">
+          <img src="./assets/images/landslide-trio.jpg" width="2400" height="1600"
+            alt="Les trois membres de LANDSLIDE devant une projection de formes géométriques colorées."
+            fetchpriority="high">
+        </picture>
       </div>
+      <div class="portrait-projection" aria-hidden="true">
+        <span class="portrait-fragment portrait-fragment-aqua"></span>
+        <span class="portrait-fragment portrait-fragment-lime"></span>
+        <span class="portrait-fragment portrait-fragment-violet"></span>
+        <span class="portrait-fragment portrait-fragment-glint"></span>
+      </div>
+      <a class="wordmark portrait-wordmark" href="./" aria-label="LANDSLIDE — accueil">LANDSLIDE</a>
     </figure>
     <main id="main">
       <section id="projet" class="section featured" aria-labelledby="project-title">
         <h1 id="project-title">Playful Data</h1>
-        <p class="eyebrow">Projet en développement</p>
-        <div class="featured-videos">
-          <figure class="video-excerpt">
-            <iframe
-              src="https://www.youtube.com/embed/99vplNi7T5Y?si=HrRJaLxbbzDDzSM2"
-              title="Playful Data — premier extrait vidéo"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-
-          </figure>
-          <figure class="video-excerpt">
-            <iframe
-              src="https://www.youtube.com/embed/ZChjdVwhggA"
-              title="Playful Data — deuxième extrait vidéo"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-
-          </figure>
-          <figure class="video-excerpt">
-            <iframe
-              src="https://www.youtube.com/embed/_GfuP4p2yg0"
-              title="Playful Data — troisième démo de la performance LANDSLIDE"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </figure>
-          <figure class="video-excerpt">
-            <iframe
-              src="https://www.youtube.com/embed/RRu42gRaCwE"
-              title="Playful Data — quatrième extrait vidéo"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </figure>
+        <div class="project-intro">
+          <p>Un concert audiovisuel immersif et ludique, conçu pour les dômes.</p>
+          <nav class="project-links" aria-label="Dans cette page">
+            <a class="project-link-primary" href="#extraits">Voir les extraits</a>
+            <a href="#membres">Découvrir le trio</a>
+          </nav>
         </div>
-        <p class="performance-documentation">LANDSLIDE a joué dans le cadre du festival <a href="https://www.elektramontreal.ca/activite/ai-scape">AI-Scape</a>, coproduit par <a href="https://www.elektramontreal.ca/">ELEKTRA</a> et <a href="https://www.wesa.kr/">WeSA</a><br>
-          Documentation stéréo et projection frontale de la performance du 4 septembre à Thila Grounds, Séoul (Korea)<br>
-        </p>
-        <p class="section-intro">Un concert audiovisuel immersif et ludique du collectif LANDSLIDE, où musique électronique, formes géométriques et textures numériques se transforment en une véritable gastronomie sonore et visuelle. Conçue pour les dômes, cette performance accessible à tous les âges propose une exploration sensorielle et joyeuse de l’abstraction numérique.</p>
+        <section class="featured-videos" aria-labelledby="extraits">
+          <h2 id="extraits" tabindex="-1">Extraits de la performance</h2>
+          <div class="featured-performance">
+            <figure class="video-excerpt">
+              <a class="video-preview" href="https://www.youtube.com/watch?v=ZChjdVwhggA" aria-label="Lire l’extrait 2 de Playful Data">
+                <img src="./assets/images/playful-data-02.webp" width="1280" height="720" alt="" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="excerpt-title">Extrait 2</span>
+                <a href="https://www.youtube.com/watch?v=ZChjdVwhggA" aria-label="Voir l’extrait 2 sur YouTube">Voir sur YouTube</a>
+              </figcaption>
+            </figure>
+            <div class="performance-context">
+              <p>Musique électronique, formes géométriques et textures numériques se transforment en une véritable gastronomie sonore et visuelle. Accessible à tous les âges, la performance propose une exploration sensorielle et joyeuse de l’abstraction numérique.</p>
+              <p class="performance-documentation">Documentation stéréo et projection frontale de la performance du 4 septembre à Thila Grounds, à Séoul, dans le cadre du festival <a href="https://www.elektramontreal.ca/activite/ai-scape">AI-Scape</a>, coproduit par <a href="https://www.elektramontreal.ca/">ELEKTRA</a> et <a href="https://www.wesa.kr/">WeSA</a>.</p>
+            </div>
+          </div>
+          <div class="additional-excerpts">
+            <figure class="video-excerpt">
+              <a class="video-preview" href="https://www.youtube.com/watch?v=99vplNi7T5Y" aria-label="Lire l’extrait 1 de Playful Data">
+                <img src="./assets/images/playful-data-01.webp" width="640" height="360" alt="" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="excerpt-title">Extrait 1</span>
+                <a href="https://www.youtube.com/watch?v=99vplNi7T5Y" aria-label="Voir l’extrait 1 sur YouTube">Voir sur YouTube</a>
+              </figcaption>
+            </figure>
+            <figure class="video-excerpt">
+              <a class="video-preview" href="https://www.youtube.com/watch?v=_GfuP4p2yg0" aria-label="Lire l’extrait 3 de Playful Data">
+                <img src="./assets/images/playful-data-03.webp" width="640" height="360" alt="" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="excerpt-title">Extrait 3</span>
+                <a href="https://www.youtube.com/watch?v=_GfuP4p2yg0" aria-label="Voir l’extrait 3 sur YouTube">Voir sur YouTube</a>
+              </figcaption>
+            </figure>
+            <figure class="video-excerpt">
+              <a class="video-preview" href="https://www.youtube.com/watch?v=RRu42gRaCwE" aria-label="Lire l’extrait 4 de Playful Data">
+                <img src="./assets/images/playful-data-04.webp" width="640" height="360" alt="" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="excerpt-title">Extrait 4</span>
+                <a href="https://www.youtube.com/watch?v=RRu42gRaCwE" aria-label="Voir l’extrait 4 sur YouTube">Voir sur YouTube</a>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
       </section>
-      <section id="membres" class="section members" aria-labelledby="members-title">
+      <div class="section-wave" aria-hidden="true"></div>
+      <section id="membres" class="section members" aria-labelledby="members-title" tabindex="-1">
         <div class="section-heading"><h2 id="members-title">Le trio</h2></div>
         <div class="member-grid">
           <article class="member" aria-labelledby="vivian-title">
-            <h3 id="vivian-title">Vivian Li</h3>
-            <p class="member-website"><a href="http://vivili.ca">vivili.ca</a></p>
-            <p class="member-bio">Artiste sonore, compositrice et musicienne basée à Montréal, Vivian Li crée une musique intime et onirique mêlant synthétiseurs, instruments acoustiques et enregistrements de terrain. Son travail explore la mémoire, la présence et le potentiel émotionnel du son.</p>
-            <div class="bandcamp-excerpt">
-              <iframe class="bandcamp-player bandcamp-album"
-                title="Vivian Li — Sonic Memories Of Fleeting Time"
-                src="https://bandcamp.com/EmbeddedPlayer/album=3146136054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
-                loading="lazy">
-                <a href="https://chezkitokatrecords.bandcamp.com/album/sonic-memories-of-fleeting-time">Sonic Memories Of Fleeting Time by Vivian Li</a>
-              </iframe>
+            <div class="member-copy">
+              <h3 id="vivian-title">Vivian Li</h3>
+              <p class="member-website"><a href="http://vivili.ca">vivili.ca</a></p>
+              <p class="member-bio">Artiste sonore, compositrice et musicienne basée à Montréal, Vivian Li crée une musique intime et onirique mêlant synthétiseurs, instruments acoustiques et enregistrements de terrain. Son travail explore la mémoire, la présence et le potentiel émotionnel du son.</p>
             </div>
-            <div class="bandcamp-excerpt">
-              <iframe class="bandcamp-player bandcamp-track"
-                title="special devivery — 2026-08-28 live at Mutek"
-                src="https://bandcamp.com/EmbeddedPlayer/track=543065218/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
-                loading="lazy">
-                <a href="https://specialdevivery.bandcamp.com/track/2026-08-28-live-at-mutek">2026-08-28 live at Mutek by special devivery</a>
-              </iframe>
+            <div class="member-media">
+              <div class="bandcamp-excerpt">
+                <a class="bandcamp-title" href="https://chezkitokatrecords.bandcamp.com/album/sonic-memories-of-fleeting-time">Sonic Memories Of Fleeting Time</a>
+                <iframe class="bandcamp-player bandcamp-album"
+                  title="Vivian Li — Sonic Memories Of Fleeting Time"
+                  src="https://bandcamp.com/EmbeddedPlayer/album=3146136054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                  loading="lazy"></iframe>
+              </div>
+              <div class="bandcamp-excerpt">
+                <a class="bandcamp-title" href="https://specialdevivery.bandcamp.com/track/2026-08-28-live-at-mutek">2026-08-28 live at Mutek</a>
+                <iframe class="bandcamp-player bandcamp-track"
+                  title="special devivery — 2026-08-28 live at Mutek"
+                  src="https://bandcamp.com/EmbeddedPlayer/track=543065218/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                  loading="lazy"></iframe>
+              </div>
             </div>
           </article>
           <article class="member" aria-labelledby="david-title">
-            <h3 id="david-title">David Piazza</h3>
-            <p class="member-website"><a href="https://davidpiazza.bandcamp.com/">davidpiazza.bandcamp.com</a></p>
-            <p class="member-bio">Musicien et artiste montréalais, David Piazza explore l’improvisation et les matériaux sonores non conventionnels à travers une approche intuitive des instruments électroniques. Sa pratique fait des accidents sonores et des comportements imprévisibles des moteurs de création.</p>
-            <figure class="video-excerpt">
-              <iframe
-                src="https://www.youtube.com/embed/Z621XKD_HNs"
-                title="David Piazza — extrait vidéo 1"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-
-            </figure>
-            <figure class="video-excerpt">
-              <iframe
-                src="https://www.youtube.com/embed/7pbmWUEnyIA"
-                title="David Piazza — extrait vidéo 2"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-
-            </figure>
+            <div class="member-copy">
+              <h3 id="david-title">David Piazza</h3>
+              <p class="member-website"><a href="https://davidpiazza.bandcamp.com/">davidpiazza.bandcamp.com</a></p>
+              <p class="member-bio">Musicien et artiste montréalais, David Piazza explore l’improvisation et les matériaux sonores non conventionnels à travers une approche intuitive des instruments électroniques. Sa pratique fait des accidents sonores et des comportements imprévisibles des moteurs de création.</p>
+            </div>
+            <div class="member-media">
+              <figure class="video-excerpt">
+                <iframe
+                  src="https://www.youtube.com/embed/Z621XKD_HNs"
+                  title="David Piazza — extrait vidéo 1"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <figure class="video-excerpt">
+                <iframe
+                  src="https://www.youtube.com/embed/7pbmWUEnyIA"
+                  title="David Piazza — extrait vidéo 2"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+            </div>
           </article>
           <article class="member" aria-labelledby="dominic-title">
-            <h3 id="dominic-title">Dominic Thibault</h3>
-            <p class="member-website"><a href="http://dominicthibault.com">dominicthibault.com</a></p>
-            <p class="member-bio">Musicien électronique, compositeur et codeur, Dominic Thibault croise musique concrète, noise et techno minimale. Il conçoit des instruments numériques et des systèmes génératifs qui nourrissent ses improvisations et ses projets collaboratifs.</p>
-            <figure class="video-excerpt">
-              <iframe
-                src="https://www.youtube.com/embed/jdruaWzd-Yw?si=OO5xhYonVkkFxc_V"
-                title="Dominic Thibault — premier extrait vidéo"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </figure>
-            <figure class="video-excerpt">
-              <iframe
-                src="https://www.youtube.com/embed/dvzmVY42Hsc?si=QN-TQiHSQ3_f8vgf"
-                title="Dominic Thibault — deuxième extrait vidéo"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </figure>
+            <div class="member-copy">
+              <h3 id="dominic-title">Dominic Thibault</h3>
+              <p class="member-website"><a href="http://dominicthibault.com">dominicthibault.com</a></p>
+              <p class="member-bio">Musicien électronique, compositeur et codeur, Dominic Thibault croise musique concrète, noise et techno minimale. Il conçoit des instruments numériques et des systèmes génératifs qui nourrissent ses improvisations et ses projets collaboratifs.</p>
+            </div>
+            <div class="member-media">
+              <figure class="video-excerpt">
+                <iframe
+                  src="https://www.youtube.com/embed/jdruaWzd-Yw?si=OO5xhYonVkkFxc_V"
+                  title="Dominic Thibault — premier extrait vidéo"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <figure class="video-excerpt">
+                <iframe
+                  src="https://www.youtube.com/embed/dvzmVY42Hsc?si=QN-TQiHSQ3_f8vgf"
+                  title="Dominic Thibault — deuxième extrait vidéo"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+            </div>
           </article>
         </div>
       </section>
+      <div class="section-wave" aria-hidden="true"></div>
     </main>
     <footer><a class="wordmark" href="./">LANDSLIDE</a><a href="#main">Retour en haut ↑</a></footer>
     <script src="./title-animation.js" defer></script>
+    <script src="./project-videos.js" defer></script>
+    <script src="./section-waves.js" defer></script>
+    <script src="./portrait-fragments.js" defer></script>
   </body>
 </html>

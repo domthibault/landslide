@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "lato",
+        "createdAt": "2026-12-08T12:44:26.683Z",
+        "reason": "Agent : Lato est la police de texte existante, documentée dans le README. La conversion vers WOFF2 conserve la famille et ses graisses."
+      }
+    ]
+  }
+}
